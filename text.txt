@@ -1,0 +1,9 @@
+<div class="career_imgs">
+                <img src="./images/skimask-theslumpgod.jpg" alt="skimask-theslumpgod" class="career_img2">
+                <img src="./images/skimask theslumpgod-2.jpg" alt="skimask-theslumpgod-two" class="career_img2">
+            </div>
+             <p class="career_text_2"> <strong>Ski Mask the Slump God</strong><br> Es una banda de hip-hop, rapero
+                estadounidense.<br> Se convirtió en su amigo
+                durante su estadía en la prisión y junto a él colaboraron en múltiples canciones después de que
+                ambos fueran liberados del centro de detención.
+            </p>
